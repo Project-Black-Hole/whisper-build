@@ -18,7 +18,8 @@ and talk to on the same computer.
   outside.
 - The workflow runs that on GitHub's `windows-2022` and `macos-26` runners.
   A pushed tag publishes one release with both packages, `SHA256SUMS` over
-  both and `sources.pin.json`: a tag is both platforms, from one commit.
+  both, `sources.pin.json` and `TERMS.md` (the terms the packages are
+  offered under): a tag is both platforms, from one commit.
 
 ## The packages
 
