@@ -8,11 +8,11 @@
     "bytes": 10064959
   },
   "vulkanSdk": {
-    "version": "1.4.363.1",
-    "url": "https://sdk.lunarg.com/sdk/download/1.4.363.1/windows/vulkansdk-windows-X64-1.4.363.1.exe",
-    "file": "vulkan-sdk-1.4.363.1-windows-x64.exe",
-    "sha256": "c02932bd9a968b22d404536108adaacac908c081cd6b0113f5bfefc523dd0a6a",
-    "bytes": 303066832
+    "version": "1.4.370.0",
+    "url": "https://sdk.lunarg.com/sdk/download/1.4.370.0/windows/vulkansdk-windows-X64-1.4.370.0.exe",
+    "file": "vulkan-sdk-1.4.370.0-windows-x64.exe",
+    "sha256": "05b984f7279c82b5e4cee9db326ade1f759230fa07a37f5f1f486f158f3a4102",
+    "bytes": 277555992
   },
   "testModel": {
     "url": "https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-tiny.bin",
